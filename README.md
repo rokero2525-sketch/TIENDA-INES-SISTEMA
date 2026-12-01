@@ -1,5 +1,5 @@
-<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/5190bd6e-13b1-4441-8033-3ee1715b741c" /><div align="center">
-  <img src="img/logo.png" alt="Logo Tienda Inés" width="140"/>
+<div align="center">
+  <img src="img/logo.png" alt="Logo Tienda Inés" width="160"/>
   <h1>🛒 TIENDA INÉS</h1>
   <p><strong>Sistema Web Integral de Gestión Comercial, Inventario y Punto de Venta (POS)</strong></p>
 
@@ -17,33 +17,19 @@
 
 **Tienda Inés** nace bajo el concepto de **centralización operativa en tiempo real** para comercios con múltiples puntos de venta. En lugar de depender de registros manuales aislados, el sistema conecta la caja diaria, el control de almacén y la supervisión gerencial en una única plataforma web responsiva accesible desde cualquier dispositivo.
 
-La arquitectura de interfaz está dividida en **tres perspectivas funcionales** diseñadas según la responsabilidad de cada miembro del equipo:
+La arquitectura del sistema está dividida en **tres secciones funcionales** diseñadas según la responsabilidad de cada miembro del equipo:
 
----
-
-### 1. 👑 Perspectiva del Administrador (Gobierno y Configuración Global)
-Representa el núcleo de control del negocio. Desde esta vista se estructura toda la operación antes de que comiencen las ventas:
+### 1. 👑 Sección Administrador (Gobierno y Configuración Global)
 * **Concepto operativo:** Control total sin restricciones de sucursal.
-* **Funciones clave:** Creación y asignación de credenciales para gerentes y vendedores, apertura de nuevos puntos de venta y administración del catálogo maestro de productos (precios de compra, precios de venta y umbrales de stock mínimo).
+* **Funciones clave:** Creación y eliminación de usuarios (gerentes y vendedores), apertura de nuevos puntos de venta y administración del catálogo general de productos (precios de compra, precios de venta y umbrales de stock mínimo).
 
-<div align="center">
-  <img src="img/vista_admin.png" alt="Perspectiva del Panel de Administrador" width="85%"/>
-  <p><em>Arquitectura conceptual del Panel de Administrador: gestión centralizada de roles, sucursales y catálogo maestro.</em></p>
-</div>
+### 2. 📊 Sección Gerente (Supervisión, Analítica y Abastecimiento)
+* **Concepto operativo:** Visibilidad total sobre la productividad y el estado del inventario por punto de venta.
+* **Funciones clave:** Cálculo automático de la venta diaria, rendimiento individual por cada vendedor(a), supervisión de alertas de stock crítico, historial de ingresos de mercadería y atención de sugerencias de clientes.
 
----
-
-### 2. 📊 Perspectiva del Gerente (Supervisión, Analítica y Abastecimiento)
-Representa el nivel táctico de control por sucursal. Su enfoque visual prioriza la toma de decisiones rápida mediante indicadores claros:
-* **Concepto operativo:** Visibilidad total sobre la productividad y el estado del inventario.
-* **Funciones clave:** Cálculo automático de la venta diaria, ranking de rendimiento individual por cada vendedor(a), supervisión de alertas de stock crítico, auditoría de ingresos de mercadería y atención de sugerencias de clientes.
-
----
-
-### 3. 🛍️ Perspectiva del Vendedor (Operación Ágil en Punto de Venta)
-Representa la primera línea de atención al cliente. La interfaz elimina distracciones administrativas para priorizar la velocidad en caja:
+### 3. 🛍️ Sección Vendedor (Operación Ágil en Punto de Venta)
 * **Concepto operativo:** Fluidez en el cobro y comunicación directa con gerencia.
-* **Funciones clave:** Punto de venta (POS) con descuento automático de existencias en su sucursal, visualización de su venta acumulada en el turno, registro rápido de reposiciones entrantes (solo aumento de stock) y envío de avisos sobre productos agotados o solicitados por el público.
+* **Funciones clave:** Punto de venta (POS) con descuento automático de existencias en su sucursal, visualización de su venta acumulada en el día, registro rápido de reposiciones entrantes (solo aumento de stock) y envío de avisos sobre productos agotados o solicitados por el público.
 
 ---
 
@@ -92,7 +78,4 @@ tienda-ines/
 │   ├── bootstrap.min.css     # Framework de diseño responsivo
 │   └── estilos.css           # Hoja de estilos personalizada
 └── 📁 img/
-    ├── logo.png              # Identidad visual de Tienda Inés
-    └── vista_admin.png       # Vista conceptual del panel de administrador
-
-
+    └── logo.png              # Logotipo oficial de Tienda Inés
