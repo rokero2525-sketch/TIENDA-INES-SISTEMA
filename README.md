@@ -1,17 +1,8 @@
-<div align="center">
-  <img src="img/logo" alt="logo" width="160"/>
+
   <h1>🛒 TIENDA INÉS</h1>
   <p><strong>Sistema Web Integral de Gestión Comercial, Inventario y Punto de Venta (POS)</strong></p>
 
-  <p>
-    <img src="https://shields.io" alt="Apache"/>
-    <img src="https://shields.io" alt="PHP"/>
-    <img src="https://shields.io" alt="MySQL"/>
-    <img src="https://shields.io" alt="Bootstrap"/>
-  </p>
-</div>
 
----
 
 ## 📖 Conceptualización del Sistema
 
