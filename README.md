@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="img/logo.png" alt="Logo Tienda Inés" width="160"/>
+  <img src="img/logo.png" alt="logo" width="160"/>
   <h1>🛒 TIENDA INÉS</h1>
   <p><strong>Sistema Web Integral de Gestión Comercial, Inventario y Punto de Venta (POS)</strong></p>
 
